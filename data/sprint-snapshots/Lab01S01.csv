@@ -1,0 +1,6 @@
+sprint,snapshotDate,issueNumber,title,state,status,assignees,url
+Lab01S01,2026-08-13T22:35:46.665Z,1,Implementar e rodar script de coleta de dados (GraphQL) para 100 repositorios,OPEN,Done,CamszMelo,https://github.com/CamszMelo/01---LABORATORIO-01-/issues/1
+Lab01S01,2026-08-13T22:35:46.665Z,2,"Configurar GitHub Projects v2 (colunas Status, limite de WIP, vínculo com repositório)",OPEN,Doing,CamszMelo,https://github.com/CamszMelo/01---LABORATORIO-01-/issues/2
+Lab01S01,2026-08-13T22:35:46.665Z,3,Implementar script de snapshot de sprint (export GraphQL → CSV),OPEN,To do,CamszMelo,https://github.com/CamszMelo/01---LABORATORIO-01-/issues/3
+Lab01S01,2026-08-13T22:35:46.665Z,4,"Escrever o relatório final do Lab01 (introdução, metodologia, resultados, discussão)",OPEN,Back Log,CamszMelo,https://github.com/CamszMelo/01---LABORATORIO-01-/issues/4
+Lab01S01,2026-08-13T22:35:46.665Z,5,Analisar resultados por RQ (RQ01-RQ07) e escrever a discus,OPEN,Back Log,CamszMelo,https://github.com/CamszMelo/01---LABORATORIO-01-/issues/5
